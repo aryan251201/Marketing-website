@@ -1,0 +1,109 @@
+<!-- Hero Section -->
+<section class="page-hero">
+  <div class="container">
+    <span class="hero-badge">Premium Quality</span>
+    <h1>Our Products</h1>
+    <p class="hero-subtitle">
+      Discover our range of pure, natural jaggery products 
+      crafted with love and tradition.
+    </p>
+  </div>
+</section>
+
+<!-- Filter Section -->
+<section class="filter-section">
+  <div class="container">
+    <div class="filter-buttons">
+      @for (category of categories; track category.id) {
+        <button 
+          class="filter-btn" 
+          [class.active]="selectedCategory() === category.id"
+          (click)="setCategory(category.id)"
+        >
+          {{ category.label }}
+        </button>
+      }
+    </div>
+  </div>
+</section>
+
+<!-- Products Grid -->
+<section class="products-section section">
+  <div class="container">
+    <div class="products-grid">
+      @for (product of filteredProducts; track product.id) {
+        <div class="product-card">
+          @if (product.isNew) {
+            <span class="badge badge-new">New</span>
+          }
+          @if (product.isBestSeller) {
+            <span class="badge badge-bestseller">Best Seller</span>
+          }
+          <div class="product-image">
+            <span>{{ product.image }}</span>
+          </div>
+          <div class="product-info">
+            <h3>{{ product.name }}</h3>
+            <p class="product-description">{{ product.description }}</p>
+            <div class="product-features">
+              @for (feature of product.features; track feature) {
+                <span class="feature-tag">{{ feature }}</span>
+              }
+            </div>
+            <div class="product-meta">
+              <span class="weight">{{ product.weight }}</span>
+            </div>
+            <div class="product-footer">
+              <span class="price">₹{{ product.price }}</span>
+              <button class="btn btn-primary btn-sm">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</section>
+
+<!-- Info Banner -->
+<section class="info-banner section-alt">
+  <div class="container">
+    <div class="banner-grid">
+      <div class="banner-item">
+        <span class="banner-icon">🚚</span>
+        <h4>Free Shipping</h4>
+        <p>On orders above ₹500</p>
+      </div>
+      <div class="banner-item">
+        <span class="banner-icon">🔒</span>
+        <h4>Secure Payment</h4>
+        <p>100% secure transactions</p>
+      </div>
+      <div class="banner-item">
+        <span class="banner-icon">↩️</span>
+        <h4>Easy Returns</h4>
+        <p>7-day return policy</p>
+      </div>
+      <div class="banner-item">
+        <span class="banner-icon">💬</span>
+        <h4>24/7 Support</h4>
+        <p>Dedicated customer care</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Bulk Order CTA -->
+<section class="bulk-order section">
+  <div class="container">
+    <div class="bulk-content">
+      <div class="bulk-text">
+        <h2>Need Bulk Orders?</h2>
+        <p>
+          We offer special pricing for bulk orders. Perfect for businesses, 
+          restaurants, and events. Contact us for wholesale inquiries.
+        </p>
+      </div>
+      <a routerLink="/contact" class="btn btn-primary">Contact for Bulk Orders</a>
+    </div>
+  </div>
+</section>

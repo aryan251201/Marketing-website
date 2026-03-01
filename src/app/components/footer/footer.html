@@ -1,0 +1,72 @@
+<footer>
+  <div class="footer-container">
+    <div class="footer-grid">
+      <!-- Brand Section -->
+      <div class="footer-brand">
+        <a routerLink="/" class="logo">
+          <span class="logo-icon">🍯</span>
+          <span class="logo-text">Jaggery</span>
+        </a>
+        <p class="brand-description">
+          Pure, natural jaggery crafted with traditional methods. 
+          Bringing sweetness and wellness to your life since generations.
+        </p>
+        <div class="social-links">
+          @for (social of socialLinks; track social.label) {
+            <a [href]="social.url" [attr.aria-label]="social.label" class="social-link">
+              {{ social.icon }}
+            </a>
+          }
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          @for (link of quickLinks; track link.path) {
+            <li><a [routerLink]="link.path">{{ link.label }}</a></li>
+          }
+        </ul>
+      </div>
+
+      <!-- Products -->
+      <div class="footer-links">
+        <h4>Our Products</h4>
+        <ul>
+          @for (product of productLinks; track product.label) {
+            <li><a routerLink="/products">{{ product.label }}</a></li>
+          }
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div class="footer-contact">
+        <h4>Get in Touch</h4>
+        <ul>
+          <li>
+            <span class="icon">📍</span>
+            <span>123 Sugar Lane, Sweet City, India</span>
+          </li>
+          <li>
+            <span class="icon">📞</span>
+            <span>+91 98765 43210</span>
+          </li>
+          <li>
+            <span class="icon">✉️</span>
+            <span>hello&#64;jaggery.com</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; {{ currentYear }} Jaggery. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookie Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>

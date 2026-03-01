@@ -1,0 +1,140 @@
+<!-- Hero Section -->
+<section class="hero">
+  <div class="hero-content">
+    <span class="hero-badge">100% Natural & Pure</span>
+    <h1>Pure Jaggery.<br>Natural Sweetness.</h1>
+    <p class="hero-subtitle">
+      Experience the authentic taste of traditional jaggery, 
+      crafted from the finest sugarcane with love and care.
+    </p>
+    <div class="hero-buttons">
+      <a routerLink="/products" class="btn btn-primary">Explore Products</a>
+      <a routerLink="/benefits" class="btn btn-secondary">Learn Benefits</a>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="hero-image">
+      <span class="emoji-large">🍯</span>
+    </div>
+    <div class="floating-badge badge-1">
+      <span>✨</span>
+      <span>Premium Quality</span>
+    </div>
+    <div class="floating-badge badge-2">
+      <span>🌿</span>
+      <span>Organic</span>
+    </div>
+  </div>
+</section>
+
+<!-- Features Section -->
+<section class="features section">
+  <div class="container">
+    <div class="section-header text-center">
+      <h2>Why Choose Our Jaggery?</h2>
+      <p>Discover the benefits of switching to pure, natural sweetness</p>
+    </div>
+    <div class="features-grid">
+      @for (feature of features; track feature.title) {
+        <div class="feature-card">
+          <div class="feature-icon">{{ feature.icon }}</div>
+          <h3>{{ feature.title }}</h3>
+          <p>{{ feature.description }}</p>
+        </div>
+      }
+    </div>
+  </div>
+</section>
+
+<!-- Products Preview Section -->
+<section class="products-preview section section-alt">
+  <div class="container">
+    <div class="section-header text-center">
+      <h2>Our Products</h2>
+      <p>Handcrafted with tradition, delivered with love</p>
+    </div>
+    <div class="products-grid">
+      @for (product of products; track product.name) {
+        <div class="product-card">
+          <div class="product-image">
+            <span>{{ product.image }}</span>
+          </div>
+          <div class="product-info">
+            <h3>{{ product.name }}</h3>
+            <p>{{ product.description }}</p>
+            <div class="product-footer">
+              <span class="price">{{ product.price }}</span>
+              <a routerLink="/products" class="btn btn-primary btn-sm">View Details</a>
+            </div>
+          </div>
+        </div>
+      }
+    </div>
+    <div class="text-center" style="margin-top: 3rem;">
+      <a routerLink="/products" class="btn btn-secondary">View All Products</a>
+    </div>
+  </div>
+</section>
+
+<!-- Stats Section -->
+<section class="stats section section-dark">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-item">
+        <span class="stat-number">50+</span>
+        <span class="stat-label">Years of Tradition</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">10K+</span>
+        <span class="stat-label">Happy Customers</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">100%</span>
+        <span class="stat-label">Natural Process</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">15+</span>
+        <span class="stat-label">Product Varieties</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials Section -->
+<section class="testimonials section">
+  <div class="container">
+    <div class="section-header text-center">
+      <h2>What Our Customers Say</h2>
+      <p>Trusted by thousands of health-conscious families</p>
+    </div>
+    <div class="testimonials-grid">
+      @for (testimonial of testimonials; track testimonial.name) {
+        <div class="testimonial-card">
+          <div class="quote-icon">"</div>
+          <p class="quote-text">{{ testimonial.quote }}</p>
+          <div class="testimonial-author">
+            <span class="avatar">{{ testimonial.avatar }}</span>
+            <div class="author-info">
+              <span class="name">{{ testimonial.name }}</span>
+              <span class="role">{{ testimonial.role }}</span>
+            </div>
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</section>
+
+<!-- CTA Section -->
+<section class="cta section">
+  <div class="container">
+    <div class="cta-content text-center">
+      <h2>Ready to Embrace Natural Sweetness?</h2>
+      <p>Join thousands of families who have made the healthy switch to pure jaggery</p>
+      <div class="cta-buttons">
+        <a routerLink="/products" class="btn btn-primary">Shop Now</a>
+        <a routerLink="/contact" class="btn btn-light">Contact Us</a>
+      </div>
+    </div>
+  </div>
+</section>

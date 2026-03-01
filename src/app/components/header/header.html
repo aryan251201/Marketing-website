@@ -1,0 +1,40 @@
+<header [class.scrolled]="isScrolled()">
+  <div class="header-container">
+    <a routerLink="/" class="logo" (click)="closeMobileMenu()">
+      <span class="logo-icon">🍯</span>
+      <span class="logo-text">Jaggery</span>
+    </a>
+
+    <nav class="nav-desktop">
+      @for (link of navLinks; track link.path) {
+        <a 
+          [routerLink]="link.path" 
+          routerLinkActive="active" 
+          [routerLinkActiveOptions]="{exact: link.path === '/'}"
+        >
+          {{ link.label }}
+        </a>
+      }
+    </nav>
+
+    <a routerLink="/contact" class="btn btn-primary cta-btn">Shop Now</a>
+
+    <button class="mobile-menu-btn" (click)="toggleMobileMenu()" [attr.aria-expanded]="mobileMenuOpen()">
+      <span class="hamburger" [class.open]="mobileMenuOpen()"></span>
+    </button>
+  </div>
+
+  <nav class="nav-mobile" [class.open]="mobileMenuOpen()">
+    @for (link of navLinks; track link.path) {
+      <a 
+        [routerLink]="link.path" 
+        routerLinkActive="active" 
+        [routerLinkActiveOptions]="{exact: link.path === '/'}"
+        (click)="closeMobileMenu()"
+      >
+        {{ link.label }}
+      </a>
+    }
+    <a routerLink="/contact" class="btn btn-primary mobile-cta" (click)="closeMobileMenu()">Shop Now</a>
+  </nav>
+</header>

@@ -1,0 +1,157 @@
+<!-- Hero Section -->
+<section class="page-hero">
+  <div class="container">
+    <span class="hero-badge">Our Story</span>
+    <h1>Crafting Sweetness<br>Since Generations</h1>
+    <p class="hero-subtitle">
+      We are a family of jaggery makers dedicated to bringing you 
+      the purest, most natural sweetness straight from the sugarcane fields.
+    </p>
+  </div>
+</section>
+
+<!-- Story Section -->
+<section class="story section">
+  <div class="container">
+    <div class="story-grid">
+      <div class="story-content">
+        <h2>Our Journey</h2>
+        <p>
+          For over five decades, our family has been crafting premium jaggery 
+          using traditional methods passed down through generations. What started 
+          as a small operation in a village has grown into a trusted brand that 
+          serves thousands of families across India.
+        </p>
+        <p>
+          We believe in the power of pure, natural sweetness. Unlike refined sugar, 
+          our jaggery retains all the natural minerals and nutrients from sugarcane, 
+          making it a healthier choice for your family.
+        </p>
+        <p>
+          Every block of jaggery we produce is a testament to our commitment to 
+          quality, tradition, and the well-being of our customers.
+        </p>
+      </div>
+      <div class="story-image">
+        <div class="image-placeholder">
+          <span>🌾</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Values Section -->
+<section class="values section section-alt">
+  <div class="container">
+    <div class="section-header text-center">
+      <h2>Our Values</h2>
+      <p>The principles that guide everything we do</p>
+    </div>
+    <div class="values-grid">
+      @for (value of values; track value.title) {
+        <div class="value-card">
+          <div class="value-icon">{{ value.icon }}</div>
+          <h3>{{ value.title }}</h3>
+          <p>{{ value.description }}</p>
+        </div>
+      }
+    </div>
+  </div>
+</section>
+
+<!-- Process Section -->
+<section class="process section">
+  <div class="container">
+    <div class="section-header text-center">
+      <h2>Our Process</h2>
+      <p>From farm to your table - a journey of purity</p>
+    </div>
+    <div class="process-steps">
+      <div class="process-step">
+        <div class="step-number">01</div>
+        <div class="step-content">
+          <h3>Harvest</h3>
+          <p>Fresh sugarcane is carefully harvested at peak ripeness from sustainable farms.</p>
+        </div>
+        <div class="step-icon">🌾</div>
+      </div>
+      <div class="process-step">
+        <div class="step-number">02</div>
+        <div class="step-content">
+          <h3>Extract</h3>
+          <p>Sugarcane juice is extracted using traditional crushing methods to preserve nutrients.</p>
+        </div>
+        <div class="step-icon">🧃</div>
+      </div>
+      <div class="process-step">
+        <div class="step-number">03</div>
+        <div class="step-content">
+          <h3>Boil</h3>
+          <p>The juice is slowly boiled in large iron vessels, a process that takes hours of careful attention.</p>
+        </div>
+        <div class="step-icon">🔥</div>
+      </div>
+      <div class="process-step">
+        <div class="step-number">04</div>
+        <div class="step-content">
+          <h3>Mold</h3>
+          <p>The concentrated syrup is poured into molds and allowed to set into solid jaggery blocks.</p>
+        </div>
+        <div class="step-icon">🧱</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Timeline Section -->
+<section class="timeline section section-dark">
+  <div class="container">
+    <div class="section-header text-center">
+      <h2>Our History</h2>
+      <p>A legacy of quality and tradition</p>
+    </div>
+    <div class="timeline-wrapper">
+      @for (event of timeline; track event.year) {
+        <div class="timeline-item">
+          <div class="timeline-year">{{ event.year }}</div>
+          <div class="timeline-content">
+            <h3>{{ event.title }}</h3>
+            <p>{{ event.description }}</p>
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</section>
+
+<!-- Team Section -->
+<section class="team section">
+  <div class="container">
+    <div class="section-header text-center">
+      <h2>Meet Our Team</h2>
+      <p>The people behind our promise of quality</p>
+    </div>
+    <div class="team-grid">
+      @for (member of team; track member.name) {
+        <div class="team-card">
+          <div class="team-avatar">{{ member.avatar }}</div>
+          <h3>{{ member.name }}</h3>
+          <span class="team-role">{{ member.role }}</span>
+          <p>{{ member.description }}</p>
+        </div>
+      }
+    </div>
+  </div>
+</section>
+
+<!-- CTA Section -->
+<section class="cta section">
+  <div class="container">
+    <div class="cta-content text-center">
+      <h2>Want to Know More?</h2>
+      <p>We'd love to hear from you and answer any questions about our products or process.</p>
+      <a routerLink="/contact" class="btn btn-light">Get in Touch</a>
+    </div>
+  </div>
+</section>

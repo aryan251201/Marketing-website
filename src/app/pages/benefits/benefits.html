@@ -1,0 +1,160 @@
+<!-- Hero Section -->
+<section class="page-hero">
+  <div class="container">
+    <span class="hero-badge">Health & Wellness</span>
+    <h1>Benefits of Jaggery</h1>
+    <p class="hero-subtitle">
+      Discover why jaggery has been cherished in traditional medicine 
+      for centuries as nature's perfect sweetener.
+    </p>
+  </div>
+</section>
+
+<!-- Intro Section -->
+<section class="intro section">
+  <div class="container">
+    <div class="intro-content text-center">
+      <h2>Nature's Healthiest Sweetener</h2>
+      <p>
+        Jaggery, known as "Gur" in India, is an unrefined natural sweetener made from 
+        sugarcane juice. Unlike refined sugar, jaggery retains all the natural minerals 
+        and vitamins present in sugarcane, making it a nutritional powerhouse.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- Health Benefits Grid -->
+<section class="benefits-grid section section-alt">
+  <div class="container">
+    <div class="section-header text-center">
+      <h2>Health Benefits</h2>
+      <p>Why health-conscious families are switching to jaggery</p>
+    </div>
+    <div class="grid">
+      @for (benefit of healthBenefits; track benefit.title) {
+        <div class="benefit-card">
+          <div class="benefit-icon">{{ benefit.icon }}</div>
+          <h3>{{ benefit.title }}</h3>
+          <p>{{ benefit.description }}</p>
+          <span class="benefit-highlight">{{ benefit.highlight }}</span>
+        </div>
+      }
+    </div>
+  </div>
+</section>
+
+<!-- Nutrition Facts -->
+<section class="nutrition section">
+  <div class="container">
+    <div class="nutrition-wrapper">
+      <div class="nutrition-header">
+        <h2>Nutrition Facts</h2>
+        <p>Per 100g serving</p>
+      </div>
+      <div class="nutrition-grid">
+        @for (fact of nutritionFacts; track fact.nutrient) {
+          <div class="nutrition-item">
+            <span class="nutrient-name">{{ fact.nutrient }}</span>
+            <span class="nutrient-value">{{ fact.value }}<span class="unit">{{ fact.unit }}</span></span>
+          </div>
+        }
+      </div>
+      <p class="nutrition-note">
+        * Values are approximate and may vary based on the source and processing method.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- Comparison Section -->
+<section class="comparison section section-dark">
+  <div class="container">
+    <div class="section-header text-center">
+      <h2>Jaggery vs Refined Sugar</h2>
+      <p>See why jaggery is the smarter choice</p>
+    </div>
+    <div class="comparison-table">
+      <div class="table-header">
+        <div class="cell">Feature</div>
+        <div class="cell jaggery">Jaggery 🍯</div>
+        <div class="cell sugar">White Sugar 🍬</div>
+      </div>
+      @for (item of comparisons; track item.feature) {
+        <div class="table-row">
+          <div class="cell feature">{{ item.feature }}</div>
+          <div class="cell jaggery">
+            <span class="check">✓</span> {{ item.jaggery }}
+          </div>
+          <div class="cell sugar">
+            <span class="cross">✗</span> {{ item.sugar }}
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</section>
+
+<!-- Uses Section -->
+<section class="uses section">
+  <div class="container">
+    <div class="section-header text-center">
+      <h2>How to Use Jaggery</h2>
+      <p>Incorporate natural sweetness into your daily life</p>
+    </div>
+    <div class="uses-grid">
+      <div class="use-card">
+        <span class="use-icon">☕</span>
+        <h3>In Beverages</h3>
+        <p>Add to tea, coffee, or warm milk for a healthier sweetening option.</p>
+      </div>
+      <div class="use-card">
+        <span class="use-icon">🍪</span>
+        <h3>In Desserts</h3>
+        <p>Use in traditional sweets, cakes, and puddings for rich flavor.</p>
+      </div>
+      <div class="use-card">
+        <span class="use-icon">🥗</span>
+        <h3>In Cooking</h3>
+        <p>Balance flavors in savory dishes and marinades.</p>
+      </div>
+      <div class="use-card">
+        <span class="use-icon">🥤</span>
+        <h3>Health Drinks</h3>
+        <p>Mix with warm water and lemon for a morning detox drink.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ Section -->
+<section class="faq section section-alt">
+  <div class="container">
+    <div class="section-header text-center">
+      <h2>Frequently Asked Questions</h2>
+      <p>Common questions about jaggery answered</p>
+    </div>
+    <div class="faq-list">
+      @for (faq of faqs; track faq.question) {
+        <div class="faq-item">
+          <h3>{{ faq.question }}</h3>
+          <p>{{ faq.answer }}</p>
+        </div>
+      }
+    </div>
+  </div>
+</section>
+
+<!-- CTA Section -->
+<section class="cta section">
+  <div class="container">
+    <div class="cta-content text-center">
+      <h2>Ready to Make the Switch?</h2>
+      <p>Experience the natural goodness of pure jaggery today</p>
+      <div class="cta-buttons">
+        <a routerLink="/products" class="btn btn-light">Explore Products</a>
+        <a routerLink="/contact" class="btn btn-secondary btn-white">Contact Us</a>
+      </div>
+    </div>
+  </div>
+</section>
